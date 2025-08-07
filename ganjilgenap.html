@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ganjil Genap</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        #output {
+            margin-top: 20px;
+            border: 1px solid #ccc;
+            padding: 10px;
+            width: 300px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Program Ganjil Genap</h1>
+    <label for="nilaiTerkecil">Nilai Terkecil:</label>
+    <input type="number" id="nilaiTerkecil" required>
+    <br><br>
+    <label for="nilaiTerbesar">Nilai Terbesar:</label>
+    <input type="number" id="nilaiTerbesar" required>
+    <br><br>
+    <button onclick="tampilkanGanjilGenap()">Tampilkan Ganjil/Genap</button>
+
+    <div id="output"></div>
+
+    <script>
+        function tampilkanGanjilGenap() {
+            const nilaiTerkecil = parseInt(document.getElementById('nilaiTerkecil').value);
+            const nilaiTerbesar = parseInt(document.getElementById('nilaiTerbesar').value);
+            let output = '';
+
+            if (nilaiTerkecil > nilaiTerbesar) {
+                output = 'Nilai terkecil harus lebih kecil dari nilai terbesar.';
+            } else {
+                for (let i = nilaiTerkecil; i <= nilaiTerbesar; i++) {
+                    if (i % 2 === 0) {
+                        output += `${i} adalah Genap<br>`;
+                    } else {
+                        output += `${i} adalah Ganjil<br>`;
+                    }
+                }
+            }
+
+            document.getElementById('output').innerHTML = output;
+        }
+    </script>
+</body>
+</html>

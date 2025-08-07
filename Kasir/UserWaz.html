@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kelola User</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+
+        .header {
+            text-align: center;
+            background: linear-gradient(135deg, #3F606F, #5F7E8A);
+            color: white;
+            padding: 20px 0;
+            border-bottom-left-radius: 20px;
+            border-bottom-right-radius: 20px;
+        }
+
+        .header h1 {
+            font-size: 24px;
+            margin: 0;
+        }
+
+        .navbar {
+            text-align: center;
+            margin: 20px 0;
+            background-color: #DCE7E9;
+            padding: 20px 0;
+            border-radius: 10px;
+        }
+
+        .navbar img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background: #ccc;
+            display: block;
+            margin: 0 auto 10px;
+        }
+
+        .navbar h2 {
+            font-size: 20px;
+            margin: 10px 0;
+            color: #3F606F;
+        }
+
+        .navbar button {
+            background: #3F606F;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            margin: 5px 0;
+            border-radius: 8px;
+            cursor: pointer;
+            width: 80%;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .navbar button:hover {
+            background: #5F7E8A;
+            color: white;
+        }
+
+        .navbar button:active {
+            background: #2E4752;
+            color: white;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 20px auto;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .form-group input,
+        .form-group select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        .buttons {
+            margin-top: 20px;
+        }
+
+        .buttons button {
+            padding: 10px 20px;
+            margin-right: 10px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        .buttons .add {
+            background: #92AA9E;
+            color: white;
+        }
+
+        .buttons .edit {
+            background: #FFC107;
+            color: white;
+        }
+
+        .buttons .delete {
+            background: #D32F2F;
+            color: white;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        table th, table td {
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: left;
+        }
+
+        table th {
+            background: #D1DCBE;
+            color: black;
+        }
+
+        table tr:nth-child(even) {
+            background: #f9f9f9;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Kelola User</h1>
+    </div>
+    <div class="navbar">
+        <img src="user-icon.png" alt="Admin">
+        <h2>ATmin</h2>
+        <button>Kelola User</button>
+        <button>Kelola Laporan</button>
+        <button>Logout</button>
+    </div>
+    <div class="container">
+        <h2>Kelola User</h2>
+        <div class="form-group">
+            <label for="tipe-user">Tipe User</label>
+            <select id="tipe-user">
+                <option value="gudang">Gudang</option>
+                <option value="kasir">Kasir</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label for="nama">Nama</label>
+            <input type="text" id="nama">
+        </div>
+        <div class="form-group">
+            <label for="telepon">Telepon</label>
+            <input type="text" id="telepon">
+        </div>
+        <div class="form-group">
+            <label for="alamat">Alamat</label>
+            <input type="text" id="alamat">
+        </div>
+        <div class="form-group">
+            <label for="username">Username</label>
+            <input type="text" id="username">
+        </div>
+        <div class="form-group">
+            <label for="password">Password</label>
+            <input type="password" id="password">
+        </div>
+        <div class="buttons">
+            <button class="add">Tambah</button>
+            <button class="edit">Edit</button>
+            <button class="delete">Hapus</button>
+        </div>
+        <table>
+            <thead>
+                <tr>
+                    <th>ID User</th>
+                    <th>Tipe User</th>
+                    <th>Nama User</th>
+                    <th>Alamat</th>
+                    <th>Telepon</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>2</td>
+                    <td>Gudang</td>
+                    <td>Barang</td>
+                    <td>Garut</td>
+                    <td>0812345****</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Kasir</td>
+                    <td>Uang</td>
+                    <td>Leles</td>
+                    <td>0812712****</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>ObE</td>
+                    <td>Bersih</td>
+                    <td>Bandung</td>
+                    <td>0812857*****</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>
